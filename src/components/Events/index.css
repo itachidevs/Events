@@ -1,0 +1,19 @@
+/* Write your CSS here */
+.events-container {
+  display: flex;
+  padding: 1rem;
+  flex-direction: row;
+  background-color: #323f4b;
+  color: #ffffff;
+}
+.event-list {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+.events {
+  width: 60%;
+}
+.results {
+  width: 40%;
+}

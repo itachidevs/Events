@@ -1,0 +1,16 @@
+/* Write your CSS here */
+.event-item {
+  list-style-type: none;
+  width: 50%;
+  padding: 1rem;
+}
+.event-image {
+  width: 100%;
+}
+.event-name {
+  font-size: 1rem;
+  color: #ffffff;
+}
+.event-location {
+  font-size: 1rem;
+}
